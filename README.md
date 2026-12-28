@@ -163,3 +163,7 @@ Slice extraction, training and evaluation code is in [Jayy268/brain-tumor-ssa-di
 ## Acknowledgements
 
 Built at the Department of Electrical and Electronics Engineering, University of Lagos, using [DINOv2](https://github.com/facebookresearch/dinov2), the [BraTS-Africa dataset](https://doi.org/10.1148/ryai.240528), the [Nigerian Brain Dataset](https://doi.org/10.25663/brainlife.pub.61) and the [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset).
+
+## Licence
+
+The code in this repository is released under the [MIT Licence](LICENSE). The model file includes weights derived from Meta's DINOv2, which is licensed under [Apache 2.0](https://github.com/facebookresearch/dinov2/blob/main/LICENSE). The datasets have their own terms.
