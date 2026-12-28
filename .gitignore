@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local model checkpoints and intermediates (the served INT8 model is tracked)
+*.pth
+*.onnx
+*.onnx.data
+!dinov2_mri_int8.onnx
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
